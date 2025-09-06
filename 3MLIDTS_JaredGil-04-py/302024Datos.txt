@@ -1,0 +1,7 @@
+Nombres: jared
+Apellidos: gil
+Edad: 19 anos
+Estatura: 180
+Telefonos : 962858828
+Genero: Hombre
+
